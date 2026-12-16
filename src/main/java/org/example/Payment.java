@@ -1,4 +1,7 @@
+
 package org.example;
 
-public class Payment {
+public interface Payment {
+
+    void pay(int amount);
 }
